@@ -1,4 +1,4 @@
-# A/B Test Analysis: Marketing Campaign
+# Marketing Campaign Analysis
 
 Проект по анализу эффективности рекламной кампании с использованием A/B тестирования.
 
